@@ -1,0 +1,223 @@
+/* Global rules */
+
+html {
+    background-color: whitesmoke;
+    font-size: 0.95em;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    background-color: #D281B5;
+    color: #2A2438;
+    margin: 0 auto;
+    padding: 20px;
+    max-width:1200px;
+}
+
+::selection {
+    color: #FFFFFF; 
+    background: #F40097;
+}
+
+h1 {
+    font-weight: normal;
+    margin: auto;
+    background: #F7F5FA;
+    line-height: 2.5em;
+}
+
+main.wrapper {
+    background-color: #F7F5FA;
+    overflow: auto;
+}
+
+p {
+    margin: 1em;
+}
+
+h2,h3 {
+    font-weight: normal;
+    margin-left: 1em;
+    line-height: 1em;
+}
+
+a {
+    color:#F40097;
+    text-decoration: none;
+}
+
+a:hover {
+    color: whitesmoke;
+    background-color: #D481AA;
+    text-decoration: none;
+}
+
+footer {
+    clear: both;
+    text-align: center;
+    padding: 1em;
+}
+
+/* end global rules */
+
+/* Responsive rules */
+
+/* DESKTOP */
+@media all and (min-width:1200px) {
+    main.wrapper {
+        width: 80%;
+        margin: auto;
+    }
+
+    h1 {
+        width: 79%;
+        padding-left: 1%;
+    }
+
+    picture.profile img {
+        width: 50%;
+        float: left;
+        margin-right: 2em;
+    }
+}
+
+/* TABLET */
+@media all and (min-width:501px) and (max-width:1199px) {
+    main.wrapper {
+        width: 90%;
+        margin: auto;
+    }
+
+    h1 {
+        width: 89%;
+        padding-left: 1%;
+    }
+
+    picture.profile img {
+        width: 50%;
+        float: right;
+        margin-left: 1em;
+    }
+}
+
+/* PHONE */
+@media all and (max-width:500px) {
+    main.wrapper {
+        width: 100%;
+    }
+
+    h1 {
+        width: 99%;
+        padding-left: 1%;
+    }
+
+    picture.profile img {
+        width: 100%;
+    }
+}
+
+/* start project container rules */
+.projects-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* The Main Project Card Wrapper */
+.project-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-2px);
+}
+
+/* The Magic Mirror: Automatically alternate left/right layout */
+.project-card:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+/* Image Control Group */
+.project-image {
+    flex-shrink: 0;
+}
+
+.project-image img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+}
+
+/* Content & CTA Link Elements */
+.project-content {
+    flex-grow: 1;
+}
+
+.project-content h2 {
+    margin-top: 0;
+    color: #1e293b;
+}
+
+.project-links {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+}
+
+/* Button styles */
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.demo-btn {
+    background-color: darkcyan;
+    color: #ffffff;
+}
+
+.demo-btn:hover {
+    background-color: rgb(95, 95, 95);
+}
+
+.repo-btn {
+    background-color: #f1f5f9;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+}
+
+.repo-btn:hover {
+    background-color: rgb(95, 95, 95);
+}
+
+/* Responsive Overrides: If screen is small, stack everything vertically */
+@media (max-width: 650px) {
+  .project-card, 
+  .project-card:nth-child(even) {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .project-links {
+    justify-content: center;
+  }
+}
+
+/* end project container rules */

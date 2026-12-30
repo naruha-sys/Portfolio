@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Uran's Projects</title>
+        <link rel="stylesheet" href="css/main.css">
+        <link rel="stylesheet" href="css/nav.css">
+        <link rel="stylesheet" href="css/animated-star.css">
+        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+        <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+        <style>
+        h1 {
+            font-family: 'Quicksand', 'Plus Jakarta Sans', sans-serif;
+            font-size: 3.0rem;
+            color: #9D65C9;
+            letter-spacing: 1.5px;
+        }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>
+                <span class="animated-star" aria-label="Achiever Star">✨</span> Uran Hayashida
+            </h1>
+            <nav class="topnav" id="myTopnav">
+                <a href="index.html">Bio</a>
+                <a href="projects.html" class="active">Projects</a>
+                <a href="https://github.com/naruha-sys" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/uran-hayashida-355136227/" target="_blank">LinkedIn</a>
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+            </nav>
+        </header>
+        <main class="wrapper">
+            <section class="projects-container">
+                <h2 class="subheader">Projects</h2>
+                <p class="subtitle">A gallery of what I've been working on.</p>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/shakespeare-bust.jpg" alt="Shakespeare bust">
+                    </div>
+                    <div class="project-content">
+                        <h2>AJAX Random Quotes Engine</h2>
+                        <p>A dynamic quote generator that pulls attitudinal statements asynchronously from a PHP server. Features custom Google Fonts styling, smooth CSS transitions, and cache-busting mechanics to ensure seamless quote updates.</p>
+                        <div class="project-links">
+                        <a href="https://naruha-sys.github.io/php-ajax-codespace-template/" class="btn demo-btn" target="_blank">Live Demo</a>
+                        <a href="https://github.com/naruha-sys/php-ajax-codespace-template" class="btn repo-btn" target="_blank">GitHub Repo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/ophelia.jpg" alt="ophelia">
+                    </div>
+                    <div class="project-content">
+                        <h2>DOM Play</h2>
+                        <p>This web application is designed as a rehearsal tool for actors. When a user clicks on a specific line or character's name, the page automatically highlights all lines spoken by that character. At the same time, any highlighted lines from other characters are un-highlighted.
+                        </p>
+
+                        <div class="project-links">
+                            <a href="https://naruha-sys.github.io/dom-play/" class="btn demo-btn" target="_blank">Live Demo</a>
+                            <a href="https://github.com/naruha-sys/dom-play" class="btn repo-btn" target="_blank">GitHub Repo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/crazy-clock.jpg" alt="Crazy Clock">
+                    </div>
+                    <div class="project-content">
+                        <h2>Time of Day</h2>
+                        <p>This page uses the JavaScript Date object to determine the current hour.</p>
+                        <p>Based on the time, it updates the background color, the displayed image, and the greeting message.</p>
+                        <div class="project-links">
+                            <a href="https://naruha-sys.github.io/time-of-day/" class="btn demo-btn" target="_blank">Live Demo</a>
+                            <a href="https://github.com/naruha-sys/time-of-day" class="btn repo-btn" target="_blank">GitHub Repo</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <footer>
+                <p><small>&copy; 2025-<span id="this-year"></span> by 
+                    Uran Hayashida, All Rights Reserved ~ 
+                    <a id="html-checker" href="#" target="_blank">Check HTML</a> ~ 
+                    <a id="css-checker" href="#" target="_blank">Check CSS</a></small>
+                </p>
+            </footer>
+        </main>
+        <script src="js/main.js" defer></script>
+    </body>
+</html>
